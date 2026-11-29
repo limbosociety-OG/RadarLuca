@@ -56,6 +56,45 @@
   },
   "itens": [
     {
+      "id": "n157",
+      "data": "2026-11-27",
+      "area": "tributario",
+      "orgao": "RFB/CGIBS",
+      "titulo": "Condomínio só emite documento fiscal de IBS/CBS nos casos previstos em lei, por rito simplificado",
+      "resumo": "Receita Federal e Comitê Gestor do IBS esclareceram que a emissão de documento fiscal por condomínios será exigida apenas nas situações específicas previstas em lei, por processo simplificado.",
+      "edai": "Afasta, por ora, a leitura de que todo condomínio edilício viraria emissor de nota no regime de IBS/CBS. Administradoras e síndicos ficam fora da obrigação geral; a exposição se concentra nas receitas que a LC 214/2025 trata como operação tributada.",
+      "veiculo": "QS Consultoria (compilado de notícias tributárias)",
+      "fonte": "https://www.qualitysupport.com.br/noticias-tributarias",
+      "verificacao": "a_confirmar",
+      "pendencia": "Localizar o ato ou nota oficial da RFB/CGIBS e as hipóteses legais em que a emissão é exigida. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
+      "id": "n156",
+      "data": "2026-11-18",
+      "area": "tributario",
+      "orgao": "RFB/CGIBS",
+      "titulo": "Produtor rural e transportador autônomo fora do regime regular dispensados de CNPJ até 2028",
+      "resumo": "Ato conjunto RFB/CGIBS dispensa, até o fim de 2028, a inscrição no CNPJ de produtores rurais e transportadores autônomos que não optaram pelo regime regular de IBS e CBS.",
+      "edai": "Retira um custo de conformidade imediato de quem fica fora do regime regular e mantém o CPF como identificador na cadeia. Para o adquirente, o crédito presumido sobre essas compras segue dependendo das regras da LC 214/2025, não da inscrição.",
+      "veiculo": "QS Consultoria (compilado de notícias tributárias)",
+      "fonte": "https://www.qualitysupport.com.br/noticias-tributarias",
+      "verificacao": "a_confirmar",
+      "pendencia": "Confirmar número e data do ato conjunto (a fonte fala em nº 8, número que já designa ato técnico de 01/10) e o texto da dispensa no DOU. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
+      "id": "n155",
+      "data": "2026-11-13",
+      "area": "tributario",
+      "orgao": "RFB/CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS 7/2026 altera o cronograma dos documentos fiscais eletrônicos",
+      "resumo": "O Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026, publicado em 13/11 e vigente desde a publicação, altera o Ato Conjunto nº 4/2026, que fixa as datas de início da obrigatoriedade dos documentos fiscais eletrônicos com IBS e CBS.",
+      "edai": "Muda as datas a que a emissão de nota com os campos de IBS e CBS está sujeita: quem planejou a adequação de sistemas pelo cronograma original precisa conferir em que fase está agora. Rejeição de documento fora do leiaute é risco operacional imediato, antes de ser tributário.",
+      "veiculo": "IRIB",
+      "fonte": "https://www.irib.org.br/ato-conjunto-rfb-cgibs-n-7-de-11-de-novembro-de-2026/",
+      "verificacao": "a_confirmar",
+      "pendencia": "Ler o texto do ato no DOU e registrar quais datas do Ato Conjunto 4/2026 mudaram. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n154",
       "data": "2026-11-27",
       "area": "ia",
