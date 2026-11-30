@@ -56,6 +56,19 @@
   },
   "itens": [
     {
+      "id": "n158",
+      "data": "2026-11-25",
+      "area": "tributario",
+      "orgao": "STJ",
+      "titulo": "STJ afeta repetitivo sobre IRRF na hora repouso alimentação depois da reforma trabalhista",
+      "resumo": "A 1ª Seção analisou em sessão virtual, de 18 a 25/11/2026, a afetação do tema que define se a hora repouso alimentação (supressão do intervalo intrajornada) tem natureza remuneratória ou indenizatória após a Lei 13.467/2017, para fins de IRRF, com notícia de suspensão nacional dos processos.",
+      "edai": "Com a suspensão, ações sobre IRRF na HRA pós-2017 param até a tese. A reforma trabalhista passou a chamar a parcela de indenizatória, e a tese decide se isso vale para o imposto de renda: se sim, abre repetição do IRRF retido sobre a verba. O precedente anterior da 1ª Seção trata da contribuição patronal antes da reforma e não resolve esta questão.",
+      "veiculo": "Tag Law",
+      "fonte": "https://tagdlaw.com.br/?p=17296",
+      "verificacao": "a_confirmar",
+      "pendencia": "Confirmar número do tema, recursos afetados, relator, resultado da afetação e o alcance da suspensão na página de repetitivos do STJ. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n157",
       "data": "2026-11-27",
       "area": "tributario",
@@ -149,12 +162,12 @@
       "area": "tributario",
       "orgao": "STF",
       "titulo": "Embargos aplicam a modulação do Tema 985 (terço de férias) em caso concreto",
-      "resumo": "Decisão monocrática acolheu embargos de declaração no ARE 1.611.652/SP para aplicar a modulação de efeitos do Tema 985, contribuição previdenciária sobre o terço constitucional de férias.",
-      "edai": "Sinaliza que o STF aplica, de ofício ou por embargos, a modulação do Tema 985 a recursos ainda pendentes: em processo sobre terço de férias que corre, o recorte temporal da modulação decide quanto da cobrança subsiste. O alcance exato do corte deve ser lido no acórdão de embargos do tema antes de qualquer uso.",
+      "resumo": "Decisão monocrática de 18/11 acolheu embargos no ARE 1.611.652/SP para aplicar a modulação do Tema 985: a contribuição sobre o terço constitucional de férias só é exigível a partir de 15/09/2020, ressalvadas as contribuições já pagas e não questionadas judicialmente até essa data.",
+      "edai": "O corte de 15/09/2020 protege quem não pagou ou já discutia em juízo antes dele; quem pagou sem questionar não recupera. Em processo ainda em curso, embargos são a via para fazer a modulação valer, e a exposição de período anterior ao corte cai para quem está dentro da ressalva.",
       "veiculo": "FCR Law (Expresso Tributário, 25/11)",
       "fonte": "https://news.fcrlaw.com.br/expresso/expresso-tributario-25-11-2026/",
       "verificacao": "a_confirmar",
-      "pendencia": "Confirmar número do ARE, relator e o sentido da aplicação da modulação no portal do STF. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária. A data de corte e o sentido da modulação do Tema 985 não foram registrados aqui sem fonte."
+      "pendencia": "Confirmar número do ARE, relator e o texto da modulação no acórdão de embargos do Tema 985 no portal do STF. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
     },
     {
       "id": "n149",
