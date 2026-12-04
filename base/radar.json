@@ -56,6 +56,18 @@
   },
   "itens": [
     {
+      "id": "n165",
+      "data": "2026-12-03",
+      "area": "imobiliario",
+      "orgao": "STJ",
+      "titulo": "Repetitivos do distrato imobiliário pautados na Segunda Seção para 03/12, sem resultado confirmado",
+      "resumo": "A Segunda Seção pautou para 03/12 os repetitivos sobre retenção no distrato de imóvel na planta, sob relatoria de Villas Bôas Cueva. Um deles discute se, em incorporação com patrimônio de afetação e contrato posterior à Lei 13.786/2018, o incorporador pode reter até 50% do valor pago. Uma fonte de 30/11 ainda trata os temas como pendentes; o resultado não foi confirmado.",
+      "veiculo": "Brasil em Folhas",
+      "fonte": "https://brasilemfolhas.com.br/2026/11/stj-julga-regras-de-retencao-em-distratos-de-imoveis-na-planta/",
+      "verificacao": "a_confirmar",
+      "pendencia": "Numeração divergente entre fontes: n137 registrou Temas 1.464 e 1.465; esta fonte fala em 1.465 e 1.466 (patrimônio de afetação). Confirmar números, se o julgamento ocorreu em 03/12 e a tese fixada na página de repetitivos do STJ. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n164",
       "data": "2026-11-29",
       "area": "tributario",
