@@ -56,6 +56,20 @@
   },
   "itens": [
     {
+      "id": "n166",
+      "data": "2026-11-30",
+      "area": "tributario",
+      "orgao": "Congresso",
+      "tese": "t30",
+      "titulo": "LC 236 obriga a Receita a seguir decisões vinculantes de STF e STJ em até 90 dias úteis",
+      "resumo": "Além do teto de multas, a LC 236/2026 obriga a Receita Federal a observar as decisões vinculantes do STF e do STJ e a informar, em até 90 dias úteis após o trânsito em julgado, como aplicará cada uma.",
+      "edai": "Encurta o intervalo entre tese ganha no tribunal e a Receita parar de autuar e de contestar: a partir do trânsito em julgado corre um prazo que o contribuinte pode cobrar. Nas teses recentes deste painel (Temas 1.412, 1.379, 1.372), o marco a vigiar passa a ser o trânsito, não a publicação do acórdão.",
+      "veiculo": "Estado de Minas",
+      "fonte": "https://www.em.com.br/networking-e-negocios/2026/11/7541472-nova-lei-obriga-a-receita-a-seguir-decisoes-do-stf-e-do-stj-veja-o-que-muda-para-a-empresa.html",
+      "verificacao": "a_confirmar",
+      "pendencia": "Conferir no texto da LC 236/2026 o dispositivo, o prazo de 90 dias úteis e a consequência do descumprimento. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n165",
       "data": "2026-12-03",
       "area": "imobiliario",
@@ -65,7 +79,7 @@
       "veiculo": "Brasil em Folhas",
       "fonte": "https://brasilemfolhas.com.br/2026/11/stj-julga-regras-de-retencao-em-distratos-de-imoveis-na-planta/",
       "verificacao": "a_confirmar",
-      "pendencia": "Numeração divergente entre fontes: n137 registrou Temas 1.464 e 1.465; esta fonte fala em 1.465 e 1.466 (patrimônio de afetação). Confirmar números, se o julgamento ocorreu em 03/12 e a tese fixada na página de repetitivos do STJ. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+      "pendencia": "Numeração: uma fonte (Vernalha Pereira, https://vernalhapereira.com.br/distrato-imobiliario-stj-definira-a-retencao-e-o-alcance-do-patrimonio-de-afetacao/) lista três temas — 1.464 (lote, contrato posterior à lei), 1.465 (contrato anterior) e 1.466 (até 50% com patrimônio de afetação) —, o que concilia n137 com esta notícia. Em 05/12 nenhuma fonte trazia tese fixada nem confirmava a sessão de 03/12; conferir na página de repetitivos do STJ. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
     },
     {
       "id": "n164",
