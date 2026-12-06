@@ -56,6 +56,44 @@
   },
   "itens": [
     {
+      "id": "n169",
+      "data": "2026-12-02",
+      "area": "societario",
+      "orgao": "STJ",
+      "titulo": "STJ vai definir se sócio responde por dívida de empresa encerrada regularmente",
+      "resumo": "Entre as 45 questões levadas ao novo regime de relevância, o STJ vai decidir a responsabilidade dos sócios por dívidas de sociedade dissolvida e extinta de forma regular.",
+      "veiculo": "Notícias Fiscais (agregador)",
+      "fonte": "https://noticiasfiscais.com.br/",
+      "verificacao": "a_confirmar",
+      "pendencia": "Fonte é agregador sem link da matéria original; confirmar número do tema, recurso afetado, órgão julgador e se a questão abrange dívida tributária ou só civil. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
+      "id": "n168",
+      "data": "2026-12-02",
+      "area": "tributario",
+      "orgao": "Senado",
+      "titulo": "Senado quer revisar o cálculo da alíquota da CBS e votar até 09/12",
+      "resumo": "O Senado pretende revisar a forma de cálculo da alíquota de referência da CBS e concluir a votação até 9 de dezembro.",
+      "edai": "Expectativa legislativa, não norma. A alíquota de referência da CBS é o número que todo contrato de longo prazo e toda precificação para 2027 usam como premissa: mudança no cálculo às vésperas da cobrança cheia altera margem e cláusulas de reequilíbrio já negociadas.",
+      "veiculo": "Notícias Fiscais (agregador)",
+      "fonte": "https://noticiasfiscais.com.br/",
+      "verificacao": "a_confirmar",
+      "pendencia": "Identificar o projeto (número do PLP), o dispositivo de cálculo da alíquota em discussão e o resultado da votação prevista para 09/12. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
+      "id": "n167",
+      "data": "2026-12-03",
+      "area": "tributario",
+      "orgao": "STJ",
+      "titulo": "STJ: CFEM não gera crédito de PIS e Cofins",
+      "resumo": "O STJ decidiu que a compensação financeira pela exploração de recursos minerais (CFEM) não gera crédito de PIS e Cofins no regime não cumulativo.",
+      "edai": "Mineradora que tomou crédito sobre a CFEM como insumo tem exposição a glosa; quem discute em juízo perde força se a decisão for de Seção ou repetitivo. Com PIS/Cofins extintos em 2027, o efeito prático é sobre o passivo dos últimos cinco anos.",
+      "veiculo": "Notícias Fiscais (agregador)",
+      "fonte": "https://noticiasfiscais.com.br/",
+      "verificacao": "a_confirmar",
+      "pendencia": "Confirmar órgão julgador (turma, Seção ou repetitivo), número do processo, relator e data; fonte é agregador sem link da matéria original. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n166",
       "data": "2026-11-30",
       "area": "tributario",
