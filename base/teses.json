@@ -1,6 +1,6 @@
 {
-  "versao": "2026-12-06T10:12Z",
-  "corte": "2026-12-06",
+  "versao": "2026-12-07T10:13Z",
+  "corte": "2026-12-07",
   "nota_de_geracao": "Fonte única de verdade do acervo. base/mapa-de-teses.md e a semente do portal são GERADOS deste arquivo por scripts/gerar.py. Não editar aqueles dois à mão, a edição é perdida na próxima geração.",
   "preambulo": "Status processual muda toda semana. Este mapa orienta o que acompanhar, não substitui consulta ao andamento. Item marcado `a confirmar` é candidato a pendência, não é fato: não entra em peça, boletim ou parecer sem fonte primária com data.",
   "blocos": [
@@ -684,6 +684,13 @@
     }
   ],
   "boletins": [
+    {
+      "id": "b12",
+      "data": "04 dez 2026",
+      "titulo": "Semana de 30/11 a 04/12",
+      "corpo": "Semana média, puxada pela reforma do consumo. CNA, CNC e CNT pediram ao STF a suspensão da CBS cheia de 2027 e questionam a dispensa de noventena da alíquota de referência. O Senado quer votar a alíquota até 09/12; sem deliberação até 15/12 vale 11,3% (TCU). A 2ª Turma do STJ negou dedução de insumos da construção na base do ISS e o STJ negou crédito de PIS/Cofins sobre a CFEM. Para estudar: noventena e alíquota de referência.",
+      "fonte": "boletins/2026-12-04.md"
+    },
     {
       "id": "b11",
       "data": "27 nov 2026",

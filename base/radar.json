@@ -56,6 +56,19 @@
   },
   "itens": [
     {
+      "id": "n170",
+      "data": "2026-11-25",
+      "area": "tributario",
+      "orgao": "STF",
+      "titulo": "CNA, CNC e CNT pedem ao STF que suspenda a CBS cheia de 2027 e questionam a dispensa de noventena da alíquota",
+      "resumo": "Em 25/11/2026, as confederações da agricultura, do comércio e dos transportes pediram ao STF a suspensão do início da cobrança efetiva da CBS e das novas alíquotas do IBS previstas para 2027, e questionam a regra que afasta a anterioridade nonagesimal para as alíquotas de referência. Sem decisão até agora.",
+      "edai": "Pedido, não decisão: as regras de 2027 seguem valendo e a adequação de sistemas e preços não pode esperar o STF. O ponto juridicamente forte é a noventena: se a alíquota de referência for fixada em dezembro e cobrada em janeiro, a tese de violação à anterioridade ganha objeto concreto e abre espaço para ação preventiva própria, independente do pedido das confederações.",
+      "veiculo": "STF (notícias) e Migalhas",
+      "fonte": "https://noticias.stf.jus.br/postsnoticias/confederacoes-pedem-ao-stf-adiamento-de-nova-etapa-da-reforma-tributaria/",
+      "verificacao": "a_confirmar",
+      "pendencia": "Identificar a ação (ADI ou ADPF), o número, o relator e os dispositivos impugnados; a notícia do STF foi localizada mas não lida diretamente. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n169",
       "data": "2026-12-02",
       "area": "societario",
@@ -73,12 +86,12 @@
       "area": "tributario",
       "orgao": "Senado",
       "titulo": "Senado quer revisar o cálculo da alíquota da CBS e votar até 09/12",
-      "resumo": "O Senado pretende revisar a forma de cálculo da alíquota de referência da CBS e concluir a votação até 9 de dezembro.",
+      "resumo": "O Senado pretende revisar o cálculo da alíquota de referência da CBS e votar até 09/12. O prazo para fixá-la vai até 15/12; sem deliberação, vale o percentual de 11,3% estimado pelo TCU, que o Ministério da Fazenda atribui em parte às isenções decorrentes de decisões do STF.",
       "edai": "Expectativa legislativa, não norma. A alíquota de referência da CBS é o número que todo contrato de longo prazo e toda precificação para 2027 usam como premissa: mudança no cálculo às vésperas da cobrança cheia altera margem e cláusulas de reequilíbrio já negociadas.",
       "veiculo": "Notícias Fiscais (agregador)",
       "fonte": "https://noticiasfiscais.com.br/",
       "verificacao": "a_confirmar",
-      "pendencia": "Identificar o projeto (número do PLP), o dispositivo de cálculo da alíquota em discussão e o resultado da votação prevista para 09/12. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+      "pendencia": "Identificar o projeto (número do PLP), o dispositivo de cálculo em discussão, a regra de default de 11,3% e o resultado da votação. Fontes complementares: Gazeta Mercantil (https://gazetamercantil.com/aliquota-cbs-11-3-isencoes-stf-durigan) e Jusconsulta (https://www.jusconsulta.com.br/noticias/aliquota-da-cbs-para-2027-pode-ser-fixada-em-dezembro-e-ja-vigorar-em-janeiro-e-empresas-questionam-o-prazo). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
     },
     {
       "id": "n167",
