@@ -56,17 +56,30 @@
   },
   "itens": [
     {
+      "id": "n173",
+      "data": "2026-12-10",
+      "area": "tributario",
+      "orgao": "STJ",
+      "titulo": "STJ admite deduzir remuneração variável e bônus de executivos da base do IRPJ",
+      "resumo": "O STJ autorizou a dedução, na apuração do IRPJ, de remuneração variável e bônus pagos a executivos.",
+      "edai": "A Receita costuma glosar bônus de diretores estatutários sob o argumento de que é participação nos lucros de administradores, indedutível. Se a decisão for de Seção ou repetitivo, empresas com glosas dessa natureza ganham fundamento para impugnar autos e pedir restituição dos últimos cinco anos; se for de turma, é precedente favorável, não vinculante.",
+      "veiculo": "FCR Law (Expresso Tributário, 10/12)",
+      "fonte": "https://news.fcrlaw.com.br/expresso/expresso-tributario-10-12-2026/",
+      "verificacao": "a_confirmar",
+      "pendencia": "Confirmar órgão julgador, número do processo, relator, se abrange diretores estatutários ou só empregados, e a data; a leitura da glosa como 'participação de administradores' é contexto nosso, não da fonte. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n172",
       "data": "2026-12-09",
       "area": "tributario",
       "orgao": "Senado",
-      "titulo": "CAE aprova alíquota de referência de 10,5% para a CBS de 2027, abaixo dos 11,3% do TCU",
-      "resumo": "A Comissão de Assuntos Econômicos aprovou em votação simbólica, em 09/12, a resolução que fixa em 10,5% a alíquota de referência da CBS para 2027, 0,8 ponto abaixo dos 11,3% calculados pelo TCU. O relator, senador Eduardo Braga, reduziu o hiato de conformidade de 15,9% para 12,5% e usou só os dados de 2024. O texto segue ao Plenário, que tem até 15/12. Para 2028, a alíquota será recalculada com a arrecadação do primeiro ano.",
-      "edai": "Ainda não é a alíquota: falta o Plenário. Se confirmada, a referência de 10,5% (com a redução de transição de 0,1 ponto prevista para 2027, a alíquota efetiva ficaria em torno de 10,4%, segundo análise de mercado) é o número a usar em precificação e contratos de 2027 — 0,8 ponto a menos que a premissa do TCU. E a fixação em dezembro para vigorar em janeiro mantém o objeto da tese da noventena (n170).",
-      "veiculo": "Reforma Tributária (portal) e WSCOM",
-      "fonte": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/comissao-do-senado-aprova-cbs-de-105-aliquota-segue-para-o-plenario",
+      "titulo": "Senado aprova alíquota de referência de 10,5% para a CBS de 2027, abaixo dos 11,3% do TCU",
+      "resumo": "CAE e Plenário aprovaram em 09/12, em votação simbólica, o Projeto de Resolução do Senado 76/2026 (rel. Eduardo Braga, em acordo com a Fazenda), que fixa em 10,5% a alíquota de referência da CBS para 2027, 0,8 ponto abaixo dos 11,3% do TCU. O relator reduziu o hiato de conformidade de 15,9% para 12,5% e usou só dados de 2024; disse que 10,5% é teto e que a média efetiva sobre a cesta de consumo seria de cerca de 7,1%. Vale só para 2027; para 2028 haverá recálculo com a arrecadação real. Segue à promulgação.",
+      "edai": "10,5% é o número a usar em precificação e contratos de 2027, 0,8 ponto abaixo da premissa do TCU; com a redução de transição de 0,1 ponto prevista para 2027, a alíquota efetiva ficaria em torno de 10,4%, segundo análise de mercado. Como vale só para 2027 e será recalculada, cláusula de reequilíbrio indexada à alíquota de referência ganha importância. A aprovação em dezembro para vigorar em janeiro dá objeto concreto à tese da noventena (n170).",
+      "veiculo": "Agência Brasil",
+      "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
       "verificacao": "a_confirmar",
-      "pendencia": "Confirmar no site do Senado o número do projeto de resolução, o texto aprovado na CAE, a data da votação em Plenário e a redução de transição de 0,1 ponto (o cálculo de 10,4% é de análise de mercado, não do texto). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+      "pendencia": "Uma fonte (Trench Rossi, https://trenchrossi.com/alertas-legais/senado-federal-aprova-aliquota-de-105-para-a-contribuicao-sobre-bens-e-servicos-cbs) fala em Resolução nº 61/2026 aprovada em 10/12; a maioria indica 09/12. Confirmar no DOU o número da resolução promulgada, a data de publicação e a redução de transição de 0,1 ponto (o cálculo de 10,4% é de análise de mercado). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
     },
     {
       "id": "n171",
@@ -117,7 +130,7 @@
       "veiculo": "JOTA",
       "fonte": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro",
       "verificacao": "a_confirmar",
-      "pendencia": "Superado em parte por n172 (CAE aprovou 10,5% em 09/12). Segue a confirmar o prazo final (15/12 ou 22/12) e a votação em Plenário. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+      "pendencia": "Superado por n172: Plenário aprovou 10,5% em 09/12. Prazo legal para evitar os 11,3% do TCU era 22/12, segundo a Agência Brasil. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
     },
     {
       "id": "n167",
