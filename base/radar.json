@@ -56,6 +56,30 @@
   },
   "itens": [
     {
+      "id": "n175",
+      "data": "2026-12-12",
+      "area": "civil",
+      "orgao": "STJ",
+      "titulo": "STJ vai decidir revisão de astreintes já vencidas nos Temas 1.442 e 1.448",
+      "resumo": "A Corte afetou os Temas 1.442 e 1.448, sob relatoria do ministro Raul Araújo, sobre a revisão de multas cominatórias (astreintes) já vencidas e os limites da proporcionalidade. O Tema 1.442 suspendeu os recursos sobre a questão; o 1.448, não.",
+      "veiculo": "Conjur",
+      "fonte": "https://conjur.com.br/2026-dez-12/astreintes-em-debate-no-stj-revisao-das-multas-vencidas-e-limites-da-proporcionalidade-nos-temas-1-442-e-1-448",
+      "verificacao": "a_confirmar",
+      "pendencia": "Texto é artigo de análise; confirmar na página de repetitivos do STJ a questão submetida de cada tema, órgão julgador e alcance da suspensão. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
+      "id": "n174",
+      "data": "2026-12-11",
+      "area": "atualidade",
+      "orgao": "STJ",
+      "titulo": "STJ suspende prazos processuais de 20/12/2026 a 31/01/2027",
+      "resumo": "Portaria STJ/GP 1.038/2026 suspende os prazos processuais no tribunal de 20 de dezembro de 2026 a 31 de janeiro de 2027.",
+      "veiculo": "STJ (notícias)",
+      "fonte": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/11122026-stj-suspende-prazos-processuais-a-partir-de-20-de-dezembro.aspx",
+      "verificacao": "a_confirmar",
+      "pendencia": "Notícia oficial localizada, não lida diretamente: conferir o texto da portaria e o que a suspensão excepciona (medidas urgentes). Vale só para o STJ; prazos administrativos e de outros tribunais seguem regra própria. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n173",
       "data": "2026-12-10",
       "area": "tributario",
@@ -239,13 +263,13 @@
       "data": "2026-11-30",
       "area": "tributario",
       "orgao": "STF",
-      "titulo": "STF julga de 11 a 18/12 súmula vinculante contra 'pautas-bomba', com parâmetro para benefício tributário",
-      "resumo": "O presidente do STF marcou para o Plenário Virtual de 11 a 18/12 a proposta de súmula vinculante do ministro Gilmar Mendes que fixa parâmetros fiscais para a criação de despesa obrigatória e a concessão de benefício tributário pelo Legislativo.",
-      "edai": "Expectativa de pauta, não decisão. Se aprovada, a súmula dá fundamento direto para questionar benefício fiscal criado sem estimativa de impacto (art. 113 do ADCT), o que alcança tanto a concessão nova quanto a defesa de quem já usufrui de benefício aprovado sem esse requisito.",
-      "veiculo": "Migalhas e Conjur",
-      "fonte": "https://www.migalhas.com.br/quentes/469458/stf-julgara-em-dezembro-proposta-contra-pautas-bomba-no-congresso",
+      "titulo": "Súmula vinculante contra 'pautas-bomba': julgamento começou em 11/12 com dois votos a favor",
+      "resumo": "O Plenário Virtual do STF começou em 11/12 a julgar a proposta de súmula vinculante do ministro Gilmar Mendes; o prazo para votos vai até 18/12. Fachin e Gilmar votaram a favor: seriam inconstitucionais as leis que criem ou alterem despesa obrigatória, ou impliquem renúncia de receita, sem estimativa de impacto orçamentário e financeiro durante a tramitação. A PGR apoiou com ajustes; a AGU apoiou e pediu aplicação a projetos em tramitação; o Senado pediu rejeição. A súmula exige oito votos; pedido de vista ou destaque pode empurrar a decisão para 2027.",
+      "edai": "Julgamento em curso, 2 votos a favor. Se aprovada, a súmula dá fundamento direto para questionar benefício fiscal criado sem estimativa de impacto (art. 113 do ADCT) — tanto a concessão nova quanto a manutenção de benefício já usufruído e aprovado sem esse requisito. Quem depende de incentivo recente deve verificar se a lei teve a estimativa na tramitação.",
+      "veiculo": "Migalhas",
+      "fonte": "https://www.migalhas.com.br/quentes/470419/stf-tem-dois-votos-a-favor-de-proposta-para-conter-pautas-bomba",
       "verificacao": "a_confirmar",
-      "pendencia": "Confirmar o texto proposto da súmula e o número da PSV no portal do STF; a remissão ao art. 113 do ADCT é leitura nossa, não da fonte. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+      "pendencia": "Confirmar o número da PSV, o texto exato do enunciado votado e se há modulação ou regra de aplicação a leis anteriores; a remissão ao art. 113 do ADCT é leitura nossa. Fontes divergem sobre o quórum com a Corte em 10 ministros. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
     },
     {
       "id": "n158",
