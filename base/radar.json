@@ -56,6 +56,19 @@
   },
   "itens": [
     {
+      "id": "n176",
+      "data": "2026-12-09",
+      "area": "tributario",
+      "orgao": "STJ",
+      "titulo": "STJ: suspensão da imunidade de contribuições sociais exige procedimento prévio",
+      "resumo": "Julgado do STJ, listado em índice de 07 a 09/12, afirma que a suspensão da imunidade de contribuições sociais de entidade beneficente depende de procedimento administrativo prévio.",
+      "edai": "Entidade beneficente autuada sem que a Receita tenha instaurado o procedimento de suspensão da imunidade tem nulidade formal a arguir, antes de discutir o mérito dos requisitos. Se for de turma, é precedente favorável, não vinculante.",
+      "veiculo": "LEGJUR (índice de notícias)",
+      "fonte": "https://www.legjur.com/noticias/arquivo/2026/12",
+      "verificacao": "a_confirmar",
+      "pendencia": "Fonte é índice de títulos; localizar o julgado (órgão, número, relator, data) e confirmar se trata de entidade beneficente (art. 195, §7º, CF) e qual procedimento a decisão exige. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n175",
       "data": "2026-12-12",
       "area": "civil",
