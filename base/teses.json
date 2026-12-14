@@ -1,6 +1,6 @@
 {
-  "versao": "2026-12-13T10:13Z",
-  "corte": "2026-12-13",
+  "versao": "2026-12-14T10:13Z",
+  "corte": "2026-12-14",
   "nota_de_geracao": "Fonte única de verdade do acervo. base/mapa-de-teses.md e a semente do portal são GERADOS deste arquivo por scripts/gerar.py. Não editar aqueles dois à mão, a edição é perdida na próxima geração.",
   "preambulo": "Status processual muda toda semana. Este mapa orienta o que acompanhar, não substitui consulta ao andamento. Item marcado `a confirmar` é candidato a pendência, não é fato: não entra em peça, boletim ou parecer sem fonte primária com data.",
   "blocos": [
@@ -684,6 +684,13 @@
     }
   ],
   "boletins": [
+    {
+      "id": "b13",
+      "data": "11 dez 2026",
+      "titulo": "Semana de 07 a 11/12",
+      "corpo": "Semana forte no Legislativo e no STF. O Senado fixou em 10,5% a alíquota de referência da CBS de 2027 (PRS 76/2026), abaixo dos 11,3% do TCU; segue à promulgação e dá objeto à tese da noventena. Começou no Plenário Virtual a súmula vinculante contra 'pautas-bomba', com Fachin e Gilmar a favor, votos até 18/12. O STJ admitiu deduzir bônus de executivos do IRPJ e decidiu a favor das transmissoras no IRPJ/CSLL. Prazos do STJ suspensos de 20/12 a 31/01. Para estudar: art. 113 do ADCT como parâmetro de validade de benefício fiscal.",
+      "fonte": "boletins/2026-12-11.md"
+    },
     {
       "id": "b12",
       "data": "04 dez 2026",
