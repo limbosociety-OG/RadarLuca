@@ -2,7 +2,7 @@
 
 # Mapa de Teses
 
-**Corte:** 2026-12-15 · **versão:** 2026-12-15T10:12Z
+**Corte:** 2026-12-16 · **versão:** 2026-12-16T10:13Z
 
 Status processual muda toda semana. Este mapa orienta o que acompanhar, não substitui consulta ao andamento. Item marcado `a confirmar` é candidato a pendência, não é fato: não entra em peça, boletim ou parecer sem fonte primária com data.
 
