@@ -56,6 +56,19 @@
   },
   "itens": [
     {
+      "id": "n178",
+      "data": "2026-12-16",
+      "area": "tributario",
+      "orgao": "STF",
+      "titulo": "Toffoli nega liminares e mantém CBS e IBS a partir de 1º de janeiro de 2027",
+      "resumo": "O ministro Dias Toffoli indeferiu em 16/12 os pedidos cautelares nas ADIs 8.053 (CNA, CNC e CNT) e 8.071 (CNS), que pediam adiar a cobrança da CBS e do IBS pela noventena. Considerou respeitada a anterioridade anual, apontou que a EC 132/2023 desenhou a implantação simultânea de IBS e CBS com a extinção do PIS/Cofins — adiar só a contribuição federal criaria descompasso — e distinguiu o precedente da ADI 939. A decisão foi a referendo em sessão virtual extraordinária de 17/12 (11h) a 18/12 (12h); Dino e Zanin acompanharam o relator até o último relato.",
+      "edai": "Cautelar negada, não mérito: a cobrança começa em 1º de janeiro de 2027, com a alíquota de referência de 10,5% (Resolução do Senado 61/2026). A tese da noventena continua viva no mérito, mas, sem liminar, quem recolher em janeiro e fevereiro sem discutir terá de buscar restituição se as ADIs forem providas — e sem decisão favorável individual, recolhe. O cálculo de quem pensava em ação preventiva muda: a chance de cautelar individual contra o entendimento do relator no STF é baixa.",
+      "veiculo": "Lex e APET",
+      "fonte": "https://www.lex.com.br/relator-rejeita-pedido-para-adiar-cobranca-de-novos-tributos-sobre-consumo-a-partir-de-janeiro-de-2027/",
+      "verificacao": "a_confirmar",
+      "pendencia": "Confirmar no portal do STF o resultado do referendo (sessão encerrada em 18/12, 12h), o placar e o texto da decisão; decisão disponível em PDF republicado por terceiros (reformatributaria.com), não lido. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n177",
       "data": "2026-12-14",
       "area": "tributario",
@@ -66,7 +79,7 @@
       "veiculo": "Conjur",
       "fonte": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/",
       "verificacao": "a_confirmar",
-      "pendencia": "Confirmar número da ADI, relator, dispositivos impugnados e se a resolução do Senado já foi publicada (o termo inicial da noventena depende da publicação). A observação sobre o plantão no recesso é leitura nossa. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+      "pendencia": "A ação da CNS é a ADI 8.071; liminar negada por Toffoli em 16/12 (n178). Confirmar o referendo. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
     },
     {
       "id": "n176",
@@ -129,7 +142,7 @@
       "veiculo": "Agência Brasil",
       "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
       "verificacao": "a_confirmar",
-      "pendencia": "Uma fonte (Trench Rossi, https://trenchrossi.com/alertas-legais/senado-federal-aprova-aliquota-de-105-para-a-contribuicao-sobre-bens-e-servicos-cbs) fala em Resolução nº 61/2026 aprovada em 10/12; a maioria indica 09/12. Confirmar no DOU o número da resolução promulgada, a data de publicação e a redução de transição de 0,1 ponto (o cálculo de 10,4% é de análise de mercado). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+      "pendencia": "Resolução do Senado nº 61/2026, publicada no DOU de 11/12 segundo fontes secundárias (Toffoli a cita na decisão de 16/12, n178). Conferir no DOU e a redução de transição de 0,1 ponto (o cálculo de 10,4% é de análise de mercado). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
     },
     {
       "id": "n171",
@@ -155,7 +168,7 @@
       "veiculo": "STF (notícias) e Migalhas",
       "fonte": "https://noticias.stf.jus.br/postsnoticias/confederacoes-pedem-ao-stf-adiamento-de-nova-etapa-da-reforma-tributaria/",
       "verificacao": "a_confirmar",
-      "pendencia": "Uma fonte identifica a ação das confederações como ADI 8.053; confirmar no portal do STF número, relator e dispositivos impugnados. O pedido do setor de serviços é ação distinta, da CNS (n177). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+      "pendencia": "Superado em parte por n178: Toffoli negou a liminar na ADI 8.053 em 16/12. Confirmar o referendo do Plenário e o mérito pendente. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
     },
     {
       "id": "n169",
@@ -289,13 +302,13 @@
       "data": "2026-11-30",
       "area": "tributario",
       "orgao": "STF",
-      "titulo": "Súmula vinculante contra 'pautas-bomba': julgamento começou em 11/12 com dois votos a favor",
-      "resumo": "O Plenário Virtual do STF começou em 11/12 a julgar a proposta de súmula vinculante do ministro Gilmar Mendes; o prazo para votos vai até 18/12. Fachin e Gilmar votaram a favor: seriam inconstitucionais as leis que criem ou alterem despesa obrigatória, ou impliquem renúncia de receita, sem estimativa de impacto orçamentário e financeiro durante a tramitação. A PGR apoiou com ajustes; a AGU apoiou e pediu aplicação a projetos em tramitação; o Senado pediu rejeição. A súmula exige oito votos; pedido de vista ou destaque pode empurrar a decisão para 2027.",
-      "edai": "Julgamento em curso, 2 votos a favor. Se aprovada, a súmula dá fundamento direto para questionar benefício fiscal criado sem estimativa de impacto (art. 113 do ADCT) — tanto a concessão nova quanto a manutenção de benefício já usufruído e aprovado sem esse requisito. Quem depende de incentivo recente deve verificar se a lei teve a estimativa na tramitação.",
-      "veiculo": "Migalhas",
-      "fonte": "https://www.migalhas.com.br/quentes/470419/stf-tem-dois-votos-a-favor-de-proposta-para-conter-pautas-bomba",
+      "titulo": "Súmula contra 'pautas-bomba' (PSV 150) alcança quórum de oito votos no Plenário Virtual",
+      "resumo": "Na PSV 150, proposta pelo ministro Gilmar Mendes, o Plenário Virtual (11 a 18/12) formou a maioria qualificada de oito votos exigida pela Lei 11.417/2006, segundo o Conjur de 18/12. O enunciado declara inconstitucionais leis que criem ou alterem despesa obrigatória ou impliquem renúncia de receita — incluindo concessão, ampliação e prorrogação de incentivos ou benefícios fiscais — sem estimativa de impacto orçamentário e financeiro na tramitação. Resultado final e texto publicado ainda não confirmados.",
+      "edai": "Se publicada como está, a súmula alcança também a prorrogação de benefício fiscal: incentivo renovado por lei sem estimativa de impacto fica exposto a controle concentrado e difuso. Quem depende de incentivo prorrogado recentemente tem de verificar a tramitação da lei. O efeito sobre benefícios já em fruição depende de regra de aplicação temporal, ainda desconhecida.",
+      "veiculo": "Conjur",
+      "fonte": "https://conjur.com.br/2026-dez-18/stf-forma-maioria-para-publicar-norma-contra-pautas-bomba-do-congresso/",
       "verificacao": "a_confirmar",
-      "pendencia": "Confirmar o número da PSV, o texto exato do enunciado votado e se há modulação ou regra de aplicação a leis anteriores; a remissão ao art. 113 do ADCT é leitura nossa. Fontes divergem sobre o quórum com a Corte em 10 ministros. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária. Relato posterior (O Antagonista, https://oantagonista.com.br/brasil/stf-tem-dois-votos-para-barrar-pautas-bomba-do-congresso/ e outros) menciona 3 a 0 com voto de Dino, que estenderia a regra a Judiciário, MP e Defensoria — não confirmado."
+      "pendencia": "Notícia publicada antes do fim da sessão (18/12, 13h45): confirmar no STF o placar final, ausência de vista ou destaque, o número da súmula editada, o texto publicado no DJe e eventual regra de aplicação a leis anteriores. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
     },
     {
       "id": "n158",
