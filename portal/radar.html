@@ -537,8 +537,8 @@ button.pr-num{border-bottom:1px solid var(--regua)} button.pr-num:hover{color:va
 
 <script>
 /* GERADO:INICIO — não editar à mão. Fonte: base/teses.json (scripts/gerar.py) */
-const SEMENTE="2026-12-19T10:03Z";
-const CORTE="2026-12-19";
+const SEMENTE="2026-12-20T10:03Z";
+const CORTE="2026-12-20";
 const BLOCOS=[
  "PIS/Cofins, base de cálculo",
  "IRPJ e CSLL",
@@ -549,7 +549,7 @@ const BLOCOS=[
  "CARF"
 ];
 const PADRAO={
- "semente": "2026-12-19T10:03Z",
+ "semente": "2026-12-20T10:03Z",
  "teses": [
   {
    "id": "t1",
@@ -1401,17 +1401,30 @@ const PADRAO={
  ],
  "radar": [
   {
+   "id": "n179",
+   "data": "2026-12-19",
+   "area": "tributario",
+   "orgao": "Justiça Federal",
+   "titulo": "Juíza concede liminar a empresa e suspende a cobrança da CBS por 90 dias",
+   "resumo": "Uma juíza de primeiro grau concedeu liminar a uma empresa para suspender por 90 dias a exigibilidade da CBS, com base na anterioridade nonagesimal, depois da fixação da alíquota de referência pelo Senado em dezembro.",
+   "edai": "Decisão isolada de primeiro grau, contrária à cautelar referendada pelo Plenário do STF em 18/12 (n178): tende a ser suspensa ou cassada, e a empresa que deixar de recolher com base nela assume risco de multa e juros se a liminar cair. Mostra, porém, que a tese da noventena tem acolhida em juízo, o que sustenta o mérito das ADIs.",
+   "veiculo": "Migalhas",
+   "fonte": "https://www.migalhas.com.br/quentes/470949/juiza-concede-liminar-a-empresa-e-suspende-cobranca-da-cbs-por-90-dias",
+   "verificacao": "a_confirmar",
+   "pendencia": "Confirmar juízo, número do processo (sem registrar dado de parte), data da decisão — se antes ou depois do referendo do STF — e se a União recorreu. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+  },
+  {
    "id": "n178",
    "data": "2026-12-16",
    "area": "tributario",
    "orgao": "STF",
-   "titulo": "Toffoli nega liminares e mantém CBS e IBS a partir de 1º de janeiro de 2027",
-   "resumo": "O ministro Dias Toffoli indeferiu em 16/12 os pedidos cautelares nas ADIs 8.053 (CNA, CNC e CNT) e 8.071 (CNS), que pediam adiar a cobrança da CBS e do IBS pela noventena. Considerou respeitada a anterioridade anual, apontou que a EC 132/2023 desenhou a implantação simultânea de IBS e CBS com a extinção do PIS/Cofins — adiar só a contribuição federal criaria descompasso — e distinguiu o precedente da ADI 939. A decisão foi a referendo em sessão virtual extraordinária de 17/12 (11h) a 18/12 (12h); Dino e Zanin acompanharam o relator até o último relato.",
-   "edai": "Cautelar negada, não mérito: a cobrança começa em 1º de janeiro de 2027, com a alíquota de referência de 10,5% (Resolução do Senado 61/2026). A tese da noventena continua viva no mérito, mas, sem liminar, quem recolher em janeiro e fevereiro sem discutir terá de buscar restituição se as ADIs forem providas — e sem decisão favorável individual, recolhe. O cálculo de quem pensava em ação preventiva muda: a chance de cautelar individual contra o entendimento do relator no STF é baixa.",
-   "veiculo": "Lex e APET",
-   "fonte": "https://www.lex.com.br/relator-rejeita-pedido-para-adiar-cobranca-de-novos-tributos-sobre-consumo-a-partir-de-janeiro-de-2027/",
+   "titulo": "STF referenda, por 7 a 3, decisão de Toffoli e mantém CBS e IBS a partir de 1º de janeiro de 2027",
+   "resumo": "O ministro Dias Toffoli indeferiu em 16/12 os pedidos cautelares nas ADIs 8.053 (CNA, CNC e CNT) e 8.071 (CNS), que pediam adiar a cobrança da CBS e do IBS pela noventena. Considerou respeitada a anterioridade anual, apontou que a EC 132/2023 desenhou a implantação simultânea de IBS e CBS com a extinção do PIS/Cofins — adiar só a contribuição federal criaria descompasso — e distinguiu o precedente da ADI 939. A decisão foi a referendo em sessão virtual extraordinária de 17/12 (11h) a 18/12 (12h); Dino e Zanin acompanharam o relator até o último relato. Em 18/12, o Plenário referendou a decisão por maioria (7 a 3, segundo Migalhas). Os três vencidos seguiram a divergência de Luiz Fux, para quem a CBS deve respeitar a noventena; quanto ao IBS, Fux acompanhou o relator. O mérito das ADIs 8.053 e 8.071 segue pendente.",
+   "edai": "Cautelar referendada, não mérito: a CBS de 10,5% (Resolução do Senado 61/2026) e o IBS começam em 1º de janeiro de 2027. A divergência de Fux mantém a tese da noventena viva para o mérito — três votos não são pouco —, mas, sem liminar, o recolhimento em janeiro e fevereiro só se recupera depois. Liminares de primeiro grau em sentido contrário (n179) passam a contrariar decisão referendada pelo Plenário e tendem a cair.",
+   "veiculo": "STF (notícias) e Migalhas",
+   "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/",
    "verificacao": "a_confirmar",
-   "pendencia": "Confirmar no portal do STF o resultado do referendo (sessão encerrada em 18/12, 12h), o placar e o texto da decisão; decisão disponível em PDF republicado por terceiros (reformatributaria.com), não lido. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+   "pendencia": "Notícia oficial do STF localizada, não lida diretamente; o placar de 7 a 3 vem de fonte secundária. Confirmar placar, votos vencidos e a ata do referendo. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
   },
   {
    "id": "n177",
@@ -1653,7 +1666,7 @@ const PADRAO={
    "veiculo": "Conjur",
    "fonte": "https://conjur.com.br/2026-dez-18/stf-forma-maioria-para-publicar-norma-contra-pautas-bomba-do-congresso/",
    "verificacao": "a_confirmar",
-   "pendencia": "Notícia publicada antes do fim da sessão (18/12, 13h45): confirmar no STF o placar final, ausência de vista ou destaque, o número da súmula editada, o texto publicado no DJe e eventual regra de aplicação a leis anteriores. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+   "pendencia": "Notícia publicada antes do fim da sessão (18/12, 13h45): confirmar no STF o placar final, ausência de vista ou destaque, o número da súmula editada, o texto publicado no DJe e eventual regra de aplicação a leis anteriores. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária. Segundo o BP Money (https://bpmoney.com.br/politica/pgr-apoia-sumula-gilmar-contra-pautas-bomba-limita-compensacao/), a PGR rejeitou o pedido do Senado para que a súmula valesse só para o futuro — ponto decisivo para benefícios já em fruição. Em 20/12 ainda não havia confirmação do resultado final."
   },
   {
    "id": "n158",
