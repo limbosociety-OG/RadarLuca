@@ -56,6 +56,19 @@
   },
   "itens": [
     {
+      "id": "n180",
+      "data": "2026-12-20",
+      "area": "tributario",
+      "orgao": "RFB",
+      "titulo": "Receita indica não aplicar multa no primeiro ano de cobrança da CBS",
+      "resumo": "Notícia de 20/12 relata que, com a manutenção da CBS em janeiro pelo STF, a Receita Federal promete isenção de multa no primeiro ano de cobrança.",
+      "edai": "Se formalizada em ato normativo, reduz o custo do erro de apuração em 2027 — mas não dispensa o tributo nem os juros. Sem ato publicado, é promessa, não regra: não sustenta deixar de recolher.",
+      "veiculo": "Agronews",
+      "fonte": "https://www.agronews.tv.br/stf-mantem-cbs-janeiro-receita",
+      "verificacao": "a_confirmar",
+      "pendencia": "Fonte fraca; localizar o ato da Receita (ou dispositivo da LC 214/2025) que prevê a dispensa de penalidades, seu alcance (multa por obrigação acessória ou também de ofício) e o período. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n179",
       "data": "2026-12-19",
       "area": "tributario",
@@ -315,13 +328,13 @@
       "data": "2026-11-30",
       "area": "tributario",
       "orgao": "STF",
-      "titulo": "Súmula contra 'pautas-bomba' (PSV 150) alcança quórum de oito votos no Plenário Virtual",
-      "resumo": "Na PSV 150, proposta pelo ministro Gilmar Mendes, o Plenário Virtual (11 a 18/12) formou a maioria qualificada de oito votos exigida pela Lei 11.417/2006, segundo o Conjur de 18/12. O enunciado declara inconstitucionais leis que criem ou alterem despesa obrigatória ou impliquem renúncia de receita — incluindo concessão, ampliação e prorrogação de incentivos ou benefícios fiscais — sem estimativa de impacto orçamentário e financeiro na tramitação. Resultado final e texto publicado ainda não confirmados.",
-      "edai": "Se publicada como está, a súmula alcança também a prorrogação de benefício fiscal: incentivo renovado por lei sem estimativa de impacto fica exposto a controle concentrado e difuso. Quem depende de incentivo prorrogado recentemente tem de verificar a tramitação da lei. O efeito sobre benefícios já em fruição depende de regra de aplicação temporal, ainda desconhecida.",
-      "veiculo": "Conjur",
-      "fonte": "https://conjur.com.br/2026-dez-18/stf-forma-maioria-para-publicar-norma-contra-pautas-bomba-do-congresso/",
+      "titulo": "STF aprova súmula vinculante contra 'pautas-bomba': benefício fiscal sem estimativa de impacto é inconstitucional",
+      "resumo": "O Plenário Virtual aprovou em 18/12, sem votos contrários (10 a 0 segundo uma fonte; 'unanimidade' segundo outras), a PSV 150, proposta pelo ministro Gilmar Mendes. É inconstitucional a lei que crie ou altere despesa obrigatória ou implique renúncia de receita — inclusive concessão, ampliação e prorrogação de benefício fiscal — sem estimativa de impacto orçamentário e financeiro; quando a LRF exigir, devem ser indicadas medidas compensatórias. A redação foi negociada com a Fazenda.",
+      "edai": "Benefício fiscal concedido, ampliado ou prorrogado sem estimativa de impacto na tramitação passa a ter vício declarável por qualquer juiz, com força vinculante. O ponto aberto é o tempo: a PGR rejeitou o pedido do Senado para valer só para o futuro, e sem regra expressa de aplicação temporal, incentivos em fruição aprovados sem estimativa ficam expostos. Quem depende de benefício recente tem de verificar a tramitação da lei que o concedeu.",
+      "veiculo": "Migalhas",
+      "fonte": "https://www.migalhas.com.br/quentes/470917/stf-forma-maioria-para-aprovar-sumula-contra-pautas-bomba",
       "verificacao": "a_confirmar",
-      "pendencia": "Notícia publicada antes do fim da sessão (18/12, 13h45): confirmar no STF o placar final, ausência de vista ou destaque, o número da súmula editada, o texto publicado no DJe e eventual regra de aplicação a leis anteriores. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária. Segundo o BP Money (https://bpmoney.com.br/politica/pgr-apoia-sumula-gilmar-contra-pautas-bomba-limita-compensacao/), a PGR rejeitou o pedido do Senado para que a súmula valesse só para o futuro — ponto decisivo para benefícios já em fruição. Em 20/12 ainda não havia confirmação do resultado final."
+      "pendencia": "Confirmar no DJe o número da súmula, o texto publicado, o placar exato e se há regra de aplicação temporal ou modulação. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
     },
     {
       "id": "n158",

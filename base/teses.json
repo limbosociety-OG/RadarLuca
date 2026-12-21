@@ -1,6 +1,6 @@
 {
-  "versao": "2026-12-20T10:03Z",
-  "corte": "2026-12-20",
+  "versao": "2026-12-21T10:03Z",
+  "corte": "2026-12-21",
   "nota_de_geracao": "Fonte única de verdade do acervo. base/mapa-de-teses.md e a semente do portal são GERADOS deste arquivo por scripts/gerar.py. Não editar aqueles dois à mão, a edição é perdida na próxima geração.",
   "preambulo": "Status processual muda toda semana. Este mapa orienta o que acompanhar, não substitui consulta ao andamento. Item marcado `a confirmar` é candidato a pendência, não é fato: não entra em peça, boletim ou parecer sem fonte primária com data.",
   "blocos": [
@@ -684,6 +684,13 @@
     }
   ],
   "boletins": [
+    {
+      "id": "b14",
+      "data": "18 dez 2026",
+      "titulo": "Semana de 14 a 18/12",
+      "corpo": "Semana forte, a última antes do recesso. Toffoli negou as liminares nas ADIs 8.053 e 8.071 e o Plenário referendou por 7 a 3 (vencidos com Fux, pela noventena na CBS): CBS de 10,5% e IBS começam em 1º de janeiro. O STF aprovou, sem votos contrários, a súmula vinculante contra 'pautas-bomba': benefício fiscal concedido, ampliado ou prorrogado sem estimativa de impacto é inconstitucional. Janela: nada esta semana. Para estudar: o efeito de cautelar negada em ADI sobre ações individuais.",
+      "fonte": "boletins/2026-12-18.md"
+    },
     {
       "id": "b13",
       "data": "11 dez 2026",
