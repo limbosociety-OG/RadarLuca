@@ -56,17 +56,43 @@
   },
   "itens": [
     {
+      "id": "n182",
+      "data": "2026-12-21",
+      "area": "tributario",
+      "orgao": "RFB/CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS 21/2026 fixa o recálculo de CBS e IBS em empreendimentos imobiliários",
+      "resumo": "Publicado em edição extra do DOU de 21/12 (assinado em 18/12), o ato disciplina o recálculo de CBS e IBS em empreendimentos imobiliários, aplicável a aquisições por contribuinte do regime regular. Na mesma série, o Ato Conjunto 22 trata dos laudos para redução a zero de CBS e IBS na compra de veículos por pessoas com deficiência ou autismo.",
+      "edai": "Incorporadoras e adquirentes no regime regular passam a ter regra operacional para o recálculo na transição — dado que muda preço de unidade vendida na planta e cláusula de repasse tributário em contratos de longo prazo.",
+      "veiculo": "Atlas Público",
+      "fonte": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-fixam-regras-de-recalculo-de-113580",
+      "verificacao": "a_confirmar",
+      "pendencia": "Ler no DOU o texto do Ato Conjunto 21/2026: hipóteses de recálculo, base e prazos. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
+      "id": "n181",
+      "data": "2026-12-16",
+      "area": "tributario",
+      "orgao": "RFB/CGIBS",
+      "titulo": "CBS e IBS de janeiro a outubro de 2027 podem ser pagos até o segundo mês seguinte à apuração",
+      "resumo": "Ato Conjunto RFB/CGIBS 15/2026, publicado em 16/12, estende o prazo de pagamento de CBS e IBS para até o segundo mês seguinte ao da apuração, para os períodos de janeiro a outubro de 2027. Em 14/12, outro ato instituiu regime transitório de recolhimento; em 15/12, outro dispensou até 30/06/2027 a habilitação do drawback suspensão.",
+      "edai": "Alívio de caixa na largada: a CBS de janeiro só vence em março, o que reduz o custo financeiro do primeiro trimestre e muda o planejamento de capital de giro. É prazo de pagamento, não de apuração — as obrigações acessórias seguem o calendário.",
+      "veiculo": "JOTA",
+      "fonte": "https://jota.info/coberturas-especiais/pulso-da-reforma/receita-e-comite-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+      "verificacao": "a_confirmar",
+      "pendencia": "Conferir no DOU o Ato Conjunto 15/2026 (prazo exato, períodos alcançados) e os atos de 14/12 (regime transitório) e 15/12 (drawback), citados pela Lefosse (https://lefosse.com/noticias/reforma-tributaria-avancos-e-ajustes-para-ter-no-radar-em-dezembro-2026/). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n180",
       "data": "2026-12-20",
       "area": "tributario",
       "orgao": "RFB",
-      "titulo": "Receita indica não aplicar multa no primeiro ano de cobrança da CBS",
-      "resumo": "Notícia de 20/12 relata que, com a manutenção da CBS em janeiro pelo STF, a Receita Federal promete isenção de multa no primeiro ano de cobrança.",
-      "edai": "Se formalizada em ato normativo, reduz o custo do erro de apuração em 2027 — mas não dispensa o tributo nem os juros. Sem ato publicado, é promessa, não regra: não sustenta deixar de recolher.",
-      "veiculo": "Agronews",
-      "fonte": "https://www.agronews.tv.br/stf-mantem-cbs-janeiro-receita",
+      "titulo": "Erro de boa-fé na apuração de CBS e IBS em 2027 não terá multa (Ato Conjunto RFB/CGIBS 9/2026)",
+      "resumo": "Ato conjunto da Receita e do Comitê Gestor do IBS, de 01/12/2026, regulamenta a dispensa de multa para contribuintes que errarem de boa-fé na apuração de CBS e IBS em 2027. Não é perdão geral de penalidades nem autorização para descumprir obrigações.",
+      "edai": "Reduz o custo do erro de implantação em 2027, mas só para erro de boa-fé e só para a multa: tributo e juros continuam devidos, e a prova da boa-fé passa a ser o ponto de disputa em autuação. Não sustenta deixar de recolher.",
+      "veiculo": "Mix Vale e BPMoney",
+      "fonte": "https://www.mixvale.com.br/2026/12/02/receita-federal-e-cgibs-regulamentam-regra-que-protege-empresas-de-multas-do-ibs-e-da-cbs-em-2027/",
       "verificacao": "a_confirmar",
-      "pendencia": "Fonte fraca; localizar o ato da Receita (ou dispositivo da LC 214/2025) que prevê a dispensa de penalidades, seu alcance (multa por obrigação acessória ou também de ofício) e o período. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+      "pendencia": "Conferir no DOU o texto do Ato Conjunto 9/2026: definição de boa-fé, multas alcançadas (acessória ou também de ofício) e período. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
     },
     {
       "id": "n179",
