@@ -537,8 +537,8 @@ button.pr-num{border-bottom:1px solid var(--regua)} button.pr-num:hover{color:va
 
 <script>
 /* GERADO:INICIO — não editar à mão. Fonte: base/teses.json (scripts/gerar.py) */
-const SEMENTE="2026-12-22T10:03Z";
-const CORTE="2026-12-22";
+const SEMENTE="2026-12-23T10:03Z";
+const CORTE="2026-12-23";
 const BLOCOS=[
  "PIS/Cofins, base de cálculo",
  "IRPJ e CSLL",
@@ -549,7 +549,7 @@ const BLOCOS=[
  "CARF"
 ];
 const PADRAO={
- "semente": "2026-12-22T10:03Z",
+ "semente": "2026-12-23T10:03Z",
  "teses": [
   {
    "id": "t1",
@@ -1408,6 +1408,19 @@ const PADRAO={
  ],
  "radar": [
   {
+   "id": "n183",
+   "data": "2026-12-21",
+   "area": "tributario",
+   "orgao": "STF",
+   "titulo": "Toffoli homologa acordo da AGU e adia CBS, IBS e Imposto Seletivo para 1º de março de 2027",
+   "resumo": "Nas ADIs 8.053 e 8.071, o ministro Dias Toffoli homologou em 21/12 acordo apresentado pela AGU em 19/12: o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo passa a 01/03/2027, data descrita como excepcional e improrrogável; até lá, mantém-se o regime tributário vigente em 31/12/2026. A decisão tem eficácia imediata e efeitos vinculantes, foi a referendo do Plenário, e o ministro deixou de homologar a cláusula 7.2. Segundo uma fonte, pedido de destaque de Flávio Dino levou o referendo ao plenário presencial.",
+   "edai": "Inverte a leitura da semana passada: a cobrança não começa em janeiro. Janeiro e fevereiro seguem no regime de 31/12/2026 — PIS/Cofins continuam devidos nesses meses, e precificação, contratos e sistemas montados para janeiro precisam ser revistos. A homologação é monocrática e o destaque de Dino leva o referendo ao presencial, que só se reúne depois do recesso: o adiamento vale de imediato, mas pode ser revisto. Liminares individuais pela noventena perdem objeto para os dois primeiros meses.",
+   "veiculo": "AGU (gov.br) e Migalhas",
+   "fonte": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
+   "verificacao": "a_confirmar",
+   "pendencia": "Ler a decisão de homologação e o termo do acordo: conteúdo da cláusula 7.2 não homologada, o que exatamente fica mantido do regime de 31/12/2026, efeito sobre a alíquota de 10,5% e sobre os atos conjuntos RFB/CGIBS; confirmar o destaque de Dino e a data do julgamento presencial. Notícia da AGU localizada, não lida diretamente; também em Migalhas (https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+  },
+  {
    "id": "n182",
    "data": "2026-12-21",
    "area": "tributario",
@@ -1431,7 +1444,7 @@ const PADRAO={
    "veiculo": "JOTA",
    "fonte": "https://jota.info/coberturas-especiais/pulso-da-reforma/receita-e-comite-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
    "verificacao": "a_confirmar",
-   "pendencia": "Conferir no DOU o Ato Conjunto 15/2026 (prazo exato, períodos alcançados) e os atos de 14/12 (regime transitório) e 15/12 (drawback), citados pela Lefosse (https://lefosse.com/noticias/reforma-tributaria-avancos-e-ajustes-para-ter-no-radar-em-dezembro-2026/). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+   "pendencia": "Conferir no DOU o Ato Conjunto 15/2026 (prazo exato, períodos alcançados) e os atos de 14/12 (regime transitório) e 15/12 (drawback), citados pela Lefosse (https://lefosse.com/noticias/reforma-tributaria-avancos-e-ajustes-para-ter-no-radar-em-dezembro-2026/). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária. Com o adiamento para 01/03/2027 (n183), verificar se o regime de prazo de pagamento de janeiro a outubro foi ajustado."
   },
   {
    "id": "n180",
@@ -1444,7 +1457,7 @@ const PADRAO={
    "veiculo": "Mix Vale e BPMoney",
    "fonte": "https://www.mixvale.com.br/2026/12/02/receita-federal-e-cgibs-regulamentam-regra-que-protege-empresas-de-multas-do-ibs-e-da-cbs-em-2027/",
    "verificacao": "a_confirmar",
-   "pendencia": "Conferir no DOU o texto do Ato Conjunto 9/2026: definição de boa-fé, multas alcançadas (acessória ou também de ofício) e período. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+   "pendencia": "Conferir no DOU o texto do Ato Conjunto 9/2026: definição de boa-fé, multas alcançadas (acessória ou também de ofício) e período. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária. Verificar se o período de dispensa acompanha o novo início em 01/03/2027 (n183)."
   },
   {
    "id": "n179",
@@ -1457,7 +1470,7 @@ const PADRAO={
    "veiculo": "Migalhas",
    "fonte": "https://www.migalhas.com.br/quentes/470949/juiza-concede-liminar-a-empresa-e-suspende-cobranca-da-cbs-por-90-dias",
    "verificacao": "a_confirmar",
-   "pendencia": "Confirmar juízo, número do processo (sem registrar dado de parte), data da decisão — se antes ou depois do referendo do STF — e se a União recorreu. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+   "pendencia": "Confirmar juízo, número do processo (sem registrar dado de parte), data da decisão — se antes ou depois do referendo do STF — e se a União recorreu. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária. Com o adiamento por acordo homologado em 21/12 (n183), a liminar individual perde objeto para janeiro e fevereiro."
   },
   {
    "id": "n178",
@@ -1470,7 +1483,7 @@ const PADRAO={
    "veiculo": "STF (notícias) e Migalhas",
    "fonte": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/",
    "verificacao": "a_confirmar",
-   "pendencia": "Notícia oficial do STF localizada, não lida diretamente; o placar de 7 a 3 vem de fonte secundária. Confirmar placar, votos vencidos e a ata do referendo. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+   "pendencia": "SUPERADO por n183: em 21/12 Toffoli homologou acordo da AGU que adia a cobrança para 01/03/2027. O referendo de 18/12 (7 a 3) tratou só da cautelar negada. Notícia oficial do STF localizada, não lida diretamente; o placar de 7 a 3 vem de fonte secundária. Confirmar placar, votos vencidos e a ata do referendo. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
   },
   {
    "id": "n177",
