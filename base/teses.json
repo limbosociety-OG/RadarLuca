@@ -1,6 +1,6 @@
 {
-  "versao": "2026-12-27T10:02Z",
-  "corte": "2026-12-27",
+  "versao": "2026-12-28T10:03Z",
+  "corte": "2026-12-28",
   "nota_de_geracao": "Fonte única de verdade do acervo. base/mapa-de-teses.md e a semente do portal são GERADOS deste arquivo por scripts/gerar.py. Não editar aqueles dois à mão, a edição é perdida na próxima geração.",
   "preambulo": "Status processual muda toda semana. Este mapa orienta o que acompanhar, não substitui consulta ao andamento. Item marcado `a confirmar` é candidato a pendência, não é fato: não entra em peça, boletim ou parecer sem fonte primária com data.",
   "blocos": [
@@ -684,6 +684,13 @@
     }
   ],
   "boletins": [
+    {
+      "id": "b15",
+      "data": "25 dez 2026",
+      "titulo": "Semana de 21 a 25/12",
+      "corpo": "Semana de recesso com uma virada: Toffoli homologou em 21/12 acordo da AGU, do CGIBS e das confederações e adiou CBS, IBS e Imposto Seletivo para 01/03/2027, com efeito imediato; Dino pediu destaque e o referendo vai ao presencial. A nota conjunta de 24/12 mantém PIS/Cofins, IPI e IOF-Seguros até 28/02 e permite levar o crédito de PIS/Cofins do bimestre à CBS de março. O boletim anterior, que dava a cobrança em janeiro, está superado. Para estudar: acordo homologado em ação direta.",
+      "fonte": "boletins/2026-12-25.md"
+    },
     {
       "id": "b14",
       "data": "18 dez 2026",

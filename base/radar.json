@@ -56,6 +56,19 @@
   },
   "itens": [
     {
+      "id": "n184",
+      "data": "2026-12-24",
+      "area": "tributario",
+      "orgao": "RFB/CGIBS",
+      "titulo": "Nota conjunta da Receita e do CGIBS detalha a transição até 28/02/2027: créditos de PIS/Cofins vão para a CBS",
+      "resumo": "Comunicado conjunto de 24/12 sobre o adiamento: PIS/Cofins, IPI e IOF-Seguros continuam incidindo até 28/02/2027 no regime atual, com sistemas abertos para regularização; o crédito de PIS/Cofins apurado em janeiro e fevereiro de 2027 poderá ser apropriado no cálculo da CBS devida a partir de março; declarações de importação recolhem PIS/Cofins-Importação até 28/02/2027; o módulo de ajuste simplificado fica disponível a partir de 16/04/2027, para a competência de março.",
+      "edai": "O crédito de PIS/Cofins de janeiro e fevereiro não se perde com a extinção das contribuições: migra para a CBS de março — o que muda a gestão de estoque e de compras no bimestre. Importação no bimestre segue com PIS/Cofins-Importação. Primeira apuração assistida da CBS é a de março, com ajuste a partir de 16/04/2027.",
+      "veiculo": "Ministério da Fazenda (nota conjunta)",
+      "fonte": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "verificacao": "a_confirmar",
+      "pendencia": "Nota oficial localizada, não lida diretamente; o teor veio de reprodução da Senior (https://documentacao.senior.com.br/exigenciaslegais/noticias/federal/2026/2026-12-24-reforma-tributaria-comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributar). Conferir a regra de apropriação do crédito e o ato normativo que a formaliza. Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n183",
       "data": "2026-12-21",
       "area": "tributario",
@@ -66,7 +79,7 @@
       "veiculo": "AGU (gov.br) e Migalhas",
       "fonte": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
       "verificacao": "a_confirmar",
-      "pendencia": "Ler a decisão de homologação e o termo do acordo: conteúdo da cláusula 7.2 não homologada, o que exatamente fica mantido do regime de 31/12/2026, efeito sobre a alíquota de 10,5% e sobre os atos conjuntos RFB/CGIBS; confirmar o destaque de Dino e a data do julgamento presencial. Notícia da AGU localizada, não lida diretamente; também em Migalhas (https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária. Detalhes do regime de transição e estimativa de impacto de até R$ 11,3 bilhões para a União citados pela FNP (https://fnp.org.br/noticias/item/4099-reforma-tributaria-prorrogada-para-marco-de-2027-entenda-as-movimentacoes-que-levaram-ao-adiamento) — conferir na nota conjunta oficial. Em 25/12, referendo presencial ainda sem data."
+      "pendencia": "Ler a decisão de homologação e o termo do acordo: conteúdo da cláusula 7.2 não homologada, o que exatamente fica mantido do regime de 31/12/2026, efeito sobre a alíquota de 10,5% e sobre os atos conjuntos RFB/CGIBS; confirmar o destaque de Dino e a data do julgamento presencial. Notícia da AGU localizada, não lida diretamente; também em Migalhas (https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária. Detalhes do regime de transição e estimativa de impacto de até R$ 11,3 bilhões para a União citados pela FNP (https://fnp.org.br/noticias/item/4099-reforma-tributaria-prorrogada-para-marco-de-2027-entenda-as-movimentacoes-que-levaram-ao-adiamento) — conferir na nota conjunta oficial. Em 25/12, referendo presencial ainda sem data. Nota conjunta oficial de 24/12 registrada em n184."
     },
     {
       "id": "n182",
