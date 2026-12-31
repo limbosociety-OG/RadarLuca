@@ -56,6 +56,19 @@
   },
   "itens": [
     {
+      "id": "n186",
+      "data": "2026-12-04",
+      "area": "tributario",
+      "orgao": "RFB",
+      "titulo": "IN RFB 2.352/2026 reúne o procedimento de habilitação a regimes especiais e benefícios fiscais",
+      "resumo": "Instrução normativa publicada em 04/12/2026, com vigência imediata, consolida os procedimentos para pedidos de habilitação a regimes especiais de tributação e a benefícios fiscais. Em 30/11, a IN RFB 2.353/2026 atualizou a lista de benefícios a informar na Dirbi.",
+      "edai": "Habilitação é condição de fruição em vários regimes: pedido fora do rito novo pode atrasar ou negar o benefício. Somada à súmula contra 'pautas-bomba' (n159) e à Dirbi ampliada, a direção é de mais controle formal sobre benefício fiscal — o custo de conformidade sobe junto com o risco de glosa.",
+      "veiculo": "Fenacon",
+      "fonte": "https://fenacon.org.br/noticias/instrucao-normativa-reune-regras-para-pedidos-de-beneficios-fiscais-e-regimes-especiais/",
+      "verificacao": "a_confirmar",
+      "pendencia": "Ler a IN 2.352/2026 no DOU: regimes alcançados, prazos de análise e efeito do indeferimento; conferir a IN 2.353/2026 (Dirbi). Leitura direta da fonte primária bloqueada na varredura; o dado veio de fonte secundária."
+    },
+    {
       "id": "n185",
       "data": "2026-12-02",
       "area": "tributario",
